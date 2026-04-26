@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<bibliographie xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+               xsi:noNamespaceSchemaLocation="schema1.xsd">
+
+  <livre>
+    <titre soustitre="أساسيات البرمجة">لغة الجافا</titre>
+    
+    <auteur>أحمد محمود</auteur>
+    
+    <tomes>
+      <tome nbPages="150" sousTitre="الجزء الأول"/>
+      <tome nbPages="200"/> </tomes>
+    
+    <infosEdition>
+      <editeur>دار النشر العالمية</editeur>
+      <lieuEdition>الجزائر</lieuEdition>
+      <lieuImpression>سطيف</lieuImpression>
+      <ISBN>978-1234567890</ISBN>
+    </infosEdition>
+    
+    <avis>كتاب مفيد جداً للمبتدئين.</avis>
+  </livre>
+
+  <article>
+    <titre>الذكاء الاصطناعي في 2024</titre>
+    <auteur>سميرة علي</auteur>
+    
+    <infosPublication nomJournal="مجلة التكنولوجيا">
+      <num_pages>15-30</num_pages>
+      <anneePublication>2024</anneePublication>
+      <numeroJournal>12</numeroJournal>
+    </infosPublication>
+    
+    <avis>مقال يلخص أهم التطورات.</avis>
+  </article>
+
+</bibliographie>

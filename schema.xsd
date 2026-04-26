@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Racine -->
+  <xs:element name="bibliographie">
+    <xs:complexType>
+      <xs:sequence>
+
+        <!-- Livre -->
+        <xs:element name="livre" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+
+              <xs:element name="titre" type="xs:string"/>
+              <xs:element name="auteur" type="xs:string" maxOccurs="unbounded"/>
+
+              <xs:element name="tomes">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="tome" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="nb_pages" type="xs:string"/>
+                          <xs:element name="sous_titre" type="xs:string"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+
+              <xs:element name="infosEdition">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="editeur" type="xs:string"/>
+                    <xs:element name="lieuEdition" type="xs:string"/>
+                    <xs:element name="lieuImpression" type="xs:string"/>
+                    <xs:element name="ISBN" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <!-- Article -->
+        <xs:element name="article" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+
+              <xs:element name="titre" type="xs:string"/>
+              <xs:element name="auteur" type="xs:string" maxOccurs="unbounded"/>
+
+              <xs:element name="infosPublication">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="nomJournal" type="xs:string"/>
+                    <xs:element name="num_pages" type="xs:string"/>
+                    <xs:element name="anneePublication" type="xs:string"/>
+                    <xs:element name="numeroJournal" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+
+              <!-- avis optionnel -->
+              <xs:element name="avis" type="xs:string" minOccurs="0"/>
+
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

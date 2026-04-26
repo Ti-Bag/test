@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<bibliographie xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="schema.xsd">
+    <livre>
+        <titre>Le Nom de la Rose</titre>
+        <auteur>Umberto Eco</auteur>
+        <tomes>
+            <tome>
+                <nb_pages>512</nb_pages>
+                <sous_titre>Édition illustrée</sous_titre>
+            </tome>
+        </tomes>
+        <infosEdition>
+            <editeur>Grasset</editeur>
+            <lieuEdition>Paris</lieuEdition>
+            <lieuImpression>Milan</lieuImpression>
+            <ISBN>978-2253033196</ISBN>
+        </infosEdition>
+    </livre>
+
+    <article>
+        <titre>Avancées dans l'intelligence artificielle</titre>
+        <auteur>Jean Dupont</auteur>
+        <auteur>Marie Curie</auteur>
+        <infosPublication>
+            <nomJournal>Revue Scientifique</nomJournal>
+            <num_pages>10-25</num_pages>
+            <anneePublication>2026</anneePublication>
+            <numeroJournal>42</numeroJournal>
+        </infosPublication>
+        <avis>Un article très complet et bien documenté.</avis>
+    </article>
+</bibliographie>
